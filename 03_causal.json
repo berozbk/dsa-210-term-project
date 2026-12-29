@@ -1,0 +1,76 @@
+{
+  "exam_day": {
+    "propensity_range_exam": [
+      0.025524816051065585,
+      0.15586632215940827
+    ],
+    "propensity_range_other": [
+      0.002895764829997278,
+      0.18535995127189656
+    ],
+    "max_ipw_weight": 39.17755951695695,
+    "abs_SMD_before": {
+      "weekend": 0.6849359450448984,
+      "baseline7": 1.5803793485447493
+    },
+    "abs_SMD_after_ipw": {
+      "weekend": 0.2592892453866603,
+      "baseline7": 1.0458021976992937
+    },
+    "moving_avg_during_exam": 273.2857142857143,
+    "lowest_moving_avg_outside_exam": {
+      "value": 182.42857142857142,
+      "date": "2026-09-21"
+    },
+    "share_of_other_days_with_moving_avg_below_exam_level": 0.0755813953488372,
+    "effect_on_log_scale": {
+      "naive": -0.4265013712620309,
+      "matching": -0.66276550955715,
+      "weighting_ipw": -3.1470153347050407,
+      "outcome_model": -0.4102750137522049
+    },
+    "effect_in_percent": {
+      "naive": -34.721102956979,
+      "matching": -48.45760481835247,
+      "weighting_ipw": -95.70197828188151,
+      "outcome_model": -33.65322377146378
+    }
+  },
+  "exam_period": {
+    "propensity_range_exam": [
+      0.029806012160937024,
+      0.10813552069724491
+    ],
+    "propensity_range_other": [
+      0.017372742836305063,
+      0.12119047178444121
+    ],
+    "max_ipw_weight": 33.55027819892571,
+    "abs_SMD_before": {
+      "weekend": 0.34937745836814166,
+      "baseline7": 0.41163660936092944
+    },
+    "abs_SMD_after_ipw": {
+      "weekend": 0.04240644851462613,
+      "baseline7": 0.023304919691809124
+    },
+    "moving_avg_during_exam": 260.55102040816325,
+    "lowest_moving_avg_outside_exam": {
+      "value": 182.42857142857142,
+      "date": "2026-09-21"
+    },
+    "share_of_other_days_with_moving_avg_below_exam_level": 0.05357142857142857,
+    "effect_on_log_scale": {
+      "naive": -0.7888035919272367,
+      "matching": -0.684068470317792,
+      "weighting_ipw": -0.9953107250436348,
+      "outcome_model": -0.8681618780732382
+    },
+    "effect_in_percent": {
+      "naive": -54.56118961962435,
+      "matching": -49.543997663435604,
+      "weighting_ipw": -63.039141994281934,
+      "outcome_model": -58.02776585354231
+    }
+  }
+}

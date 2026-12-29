@@ -1,0 +1,27 @@
+{
+  "alpha_bonferroni": 0.025,
+  "H1__exam_day": {
+    "n_exam_days": 5,
+    "n_other_days": 176,
+    "median_exam": 337.0,
+    "median_other": 569.0,
+    "median_gap": -232.0,
+    "randomization_p": 0.2302884855757212,
+    "mannwhitney_p": 0.06092706932813008,
+    "welch_t_p": 0.04800257522003577,
+    "cohens_d": -0.5620005906424148,
+    "significant_at_bonferroni_alpha": false
+  },
+  "H1__exam_period": {
+    "n_exam_days": 9,
+    "n_other_days": 172,
+    "median_exam": 235.0,
+    "median_other": 579.5,
+    "median_gap": -344.5,
+    "randomization_p": 0.026298685065746712,
+    "mannwhitney_p": 0.0010398670982567273,
+    "welch_t_p": 0.002444654601550357,
+    "cohens_d": -1.062523114751962,
+    "significant_at_bonferroni_alpha": false
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "daily_videos_median": 562.0,
+  "daily_videos_min": 62,
+  "daily_videos_max": 2668,
+  "acf_lag1": 0.5692865412587558,
+  "ljung_box_p_m10": 3.4234721303735866e-22
+}
