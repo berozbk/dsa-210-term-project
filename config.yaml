@@ -1,0 +1,8 @@
+# ---- Edit me ----------------------------------------------------------------
+raw_path: data/raw/user_data_tiktok.json
+# My exam days, November 2026 (one exam per day).
+exam_days: ["2026-11-07", "2026-11-09", "2026-11-12", "2026-11-14", "2026-11-15"]
+# Two ways to define "stress time" (both are reported):
+#   exam_day    = only the 5 exam days
+#   exam_period = every day from the first to the last exam (7-15 Nov), study days in between included
+random_seed: 210
