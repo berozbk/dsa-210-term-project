@@ -7,7 +7,7 @@ Data: my own TikTok data export (19 May – 17 Nov 2026): 116,676 watched videos
 > **Does exam stress change my TikTok use, or is the drop I see only normal fluctuation?**
 
 ## Data
-I requested my data from TikTok (`Your Activity → Watch History`) and counted the videos I watched each day.
+I requested my data from TikTok and counted the videos I watched each day.
 **Exam days** (one exam per day): 7, 9, 12, 14 and 15 November 2026. I look at "stress time" in two ways:
 * **A – exam days only** (5 days)
 * **B – exam period**: every day from the first to the last exam, 7–15 Nov (9 days, study days in between included)
@@ -15,7 +15,7 @@ I requested my data from TikTok (`Your Activity → Watch History`) and counted 
 Definition B was added *after* I saw that A gives a weaker result: my usage is also very low on the study days between the exams (e.g. 140 videos on 10 Nov and 81 on 13 Nov), and those days were counted as "normal" in A.
 
 ## Steps (each uses a tool from the course)
-| Step | Question | Tools from the lectures | Script |
+| Step | Question | Tools | Script |
 |---|---|---|---|
 | 1 | Count videos per day | pandas | `01_prepare.py` |
 | 2 | What does my usage look like? Does a day depend on the previous day? | line plot, 7-day moving average, ACF, Ljung-Box (Time Series) | `02_explore.py` |
